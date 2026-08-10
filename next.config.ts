@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/:asset(designphox-favicon.png|og-v5.png)",
+        source: "/:asset(designphox-favicon.png|og-v5.png|ario-logo.png)",
         headers: [
           { key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" },
         ],
