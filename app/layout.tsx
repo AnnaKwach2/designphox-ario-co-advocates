@@ -20,9 +20,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://wedah-co-advocates.annakwaach.chatgpt.site"),
-  title: "Anne A. Wedah & Co Advocates | Nairobi Law Firm",
-  description: "A Nairobi law firm offering succession and family law, property and conveyancing, litigation, dispute resolution, and commercial business law services.",
+  metadataBase: new URL("https://ario-co-advocates.annakwaach.chatgpt.site"),
+  title: "Ario & Co Advocates | Nairobi Law Firm",
+  description: "A full-service Nairobi law firm offering tax law, family law, procurement law, and general commercial and civil legal representation.",
   alternates: { canonical: "/" },
   icons: {
     icon: [{ url: "/designphox-favicon.png?v=1", type: "image/png" }],
@@ -30,15 +30,15 @@ export const metadata: Metadata = {
     apple: "/designphox-favicon.png?v=1",
   },
   openGraph: {
-    title: "Anne A. Wedah & Co Advocates | Practical legal guidance.",
-    description: "Practical legal support for families, businesses and private clients in Nairobi, Kenya.",
+    title: "Ario & Co Advocates | Full-service legal support.",
+    description: "Tax, family, procurement, commercial and civil legal services in Nairobi, Kenya.",
     type: "website",
-    images: [{ url: "/og-v5.png", width: 1200, height: 630, alt: "Anne A. Wedah & Co Advocates" }],
+    images: [{ url: "/og-v5.png", width: 1200, height: 630, alt: "Ario & Co Advocates" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anne A. Wedah & Co Advocates | Practical legal guidance.",
-    description: "Practical legal support for families, businesses and private clients in Nairobi, Kenya.",
+    title: "Ario & Co Advocates | Full-service legal support.",
+    description: "Tax, family, procurement, commercial and civil legal services in Nairobi, Kenya.",
     images: ["/og-v5.png"],
   },
 };

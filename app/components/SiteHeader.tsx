@@ -13,7 +13,7 @@ export function SiteHeader() {
   const isActive = (href: string) => href === "/" ? pathname === "/" : pathname.startsWith(href);
   return (
     <header className="nav-shell">
-      <a className="brand wedah-brand" href="/" aria-label="Wedah & Co Advocates home"><Image src="/wedah-logo.png" alt="Wedah & Co Advocates" width={48} height={48} priority /><span className="wedah-wordmark"><strong>Wedah &amp; Co</strong><small>Advocates</small></span></a>
+      <a className="brand ario-brand" href="/" aria-label="Ario & Co Advocates home"><Image src="/ario-logo.png" alt="Ario & Co Advocates" width={72} height={48} priority /><span className="ario-wordmark"><strong>Ario &amp; Co</strong><small>Advocates</small></span></a>
       <button className="menu-button" type="button" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}><span /><span /></button>
       <nav className={open ? "nav-links open" : "nav-links"} aria-label="Primary navigation">
         <a className={isActive("/") ? "active" : undefined} aria-current={isActive("/") ? "page" : undefined} href="/">Home</a>

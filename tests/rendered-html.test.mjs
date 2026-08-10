@@ -7,8 +7,8 @@ const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 test("publishes production metadata and social sharing details", async () => {
   const layout = await read("../app/layout.tsx");
 
-  assert.match(layout, /metadataBase:\s*new URL\("https:\/\/wedah-co-advocates\.annakwaach\.chatgpt\.site"\)/);
-  assert.match(layout, /Anne A\. Wedah & Co Advocates/);
+  assert.match(layout, /metadataBase:\s*new URL\("https:\/\/ario-co-advocates\.annakwaach\.chatgpt\.site"\)/);
+  assert.match(layout, /Ario & Co Advocates/);
   assert.match(layout, /openGraph:/);
   assert.match(layout, /twitter:/);
   assert.doesNotMatch(layout, /localhost/);
@@ -21,10 +21,10 @@ test("keeps every public practice route statically discoverable", async () => {
   ]);
 
   for (const slug of [
-    "succession-family-law",
-    "property-conveyancing",
-    "litigation-dispute-resolution",
-    "commercial-business-law",
+    "tax-law",
+    "family-law",
+    "procurement-law",
+    "commercial-civil-representation",
   ]) {
     assert.match(data, new RegExp(`slug:\\s*"${slug}"`));
   }

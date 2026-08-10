@@ -3,7 +3,7 @@ import { SiteHeader } from "../components/SiteHeader";
 import { SiteFooter } from "../components/SiteFooter";
 import { expertiseAreas } from "../expertise-data";
 
-export const metadata: Metadata = { title: "Legal Services | Anne A. Wedah & Co Advocates", description: "Explore succession and family law, property and conveyancing, litigation, dispute resolution, and commercial business law services in Kenya." };
+export const metadata: Metadata = { title: "Legal Services | Ario & Co Advocates", description: "Explore tax law, family law, procurement law, and general commercial and civil legal representation in Kenya." };
 
 export default function ExpertiseIndex() {
   return <main id="top"><div className="noise" aria-hidden="true" /><SiteHeader />

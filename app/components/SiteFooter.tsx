@@ -7,7 +7,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="footer-grid">
         <div className="footer-brand">
-          <a className="brand wedah-brand footer-wedah-brand" href="/#home" aria-label="Wedah & Co Advocates home"><Image src="/wedah-logo.png" alt="Wedah & Co Advocates" width={58} height={58} /><span className="wedah-wordmark"><strong>Wedah &amp; Co</strong><small>Advocates</small></span></a>
+          <a className="brand ario-brand footer-ario-brand" href="/#home" aria-label="Ario & Co Advocates home"><Image src="/ario-logo.png" alt="Ario & Co Advocates" width={87} height={58} /><span className="ario-wordmark"><strong>Ario &amp; Co</strong><small>Advocates</small></span></a>
           <p>Practical legal counsel for businesses,<br />families and private clients in Kenya.</p>
           <div className="socials" aria-label="Social media links">
             <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook demo link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.25c0-1.02.28-1.71 1.75-1.71H17V2.4c-.3-.04-1.35-.13-2.57-.13-2.55 0-4.3 1.56-4.3 4.42V9.5H7.25V13h2.88v9h3.37Z" /></svg></a>
@@ -20,16 +20,16 @@ export function SiteFooter() {
         <div className="footer-column"><h3>Expertise</h3>{expertiseAreas.map(area => <a key={area.slug} href={`/expertise/${area.slug}`}>{area.title}</a>)}</div>
         <div className="footer-column footer-contact">
           <h3>Have a question?</h3>
-          <a href="https://maps.google.com/?q=Bishops+Garden+Towers+1st+Ngong+Avenue+Nairobi" target="_blank" rel="noreferrer"><span className="contact-icon">◆</span><span>2nd Floor, Bishops Garden Towers<br />1st Ngong Avenue, Nairobi, Kenya</span></a>
-          <a href="tel:+254202736999"><span className="contact-icon">☎</span><span>+254 20 2736999</span></a>
-          <a href="tel:+254728652692"><span className="contact-icon">☎</span><span>+254 728 652692</span></a>
+          <a href="https://maps.google.com/?q=Elgeyo+Marakwet+Road+Hurlingham+Nairobi" target="_blank" rel="noreferrer"><span className="contact-icon">◆</span><span>Off Elgeyo Marakwet Road<br />Hurlingham/Kilimani, Nairobi, Kenya</span></a>
+          <a href="tel:+254722881485"><span className="contact-icon">☎</span><span>+254 722 881485</span></a>
+          <a href="tel:+254734544062"><span className="contact-icon">☎</span><span>+254 734 544062</span></a>
           <a href="/contact"><span className="contact-icon">@</span><span>Email enquiries via consultation form</span></a>
-          <span className="domain-placeholder">P.O. Box 53013–00200<br />City Square, Nairobi, Kenya</span>
+          <span className="domain-placeholder">Postal address available on request<br />Nairobi, Kenya</span>
         </div>
       </div>
       {/* Permanent demo disclosure: preserve this exact message during all client customizations. */}
       <p className="footer-disclaimer">This website is a DesignPhox demonstration created to showcase modern website design for Kenyan law firms.</p>
-      <div className="footer-bottom"><span>Copyright © 2026. Anne A. Wedah &amp; Co Advocates. Design By <a href="https://designphox.com" target="_blank" rel="noreferrer">DesignPhox</a>.</span><span>Nairobi · Kenya</span><a href="#top">Back to top ↑</a></div>
+      <div className="footer-bottom"><span>Copyright © 2026. Ario &amp; Co Advocates. Design By <a href="https://designphox.com" target="_blank" rel="noreferrer">DesignPhox</a>.</span><span>Nairobi · Kenya</span><a href="#top">Back to top ↑</a></div>
     </footer>
   );
 }
