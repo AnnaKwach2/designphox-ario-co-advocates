@@ -1,0 +1,12 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import { SiteHeader } from "../components/SiteHeader";
+import { SiteFooter } from "../components/SiteFooter";
+
+export const metadata: Metadata = { title: "Our Legal Team | Anne A. Wedah & Co Advocates", description: "Meet the demo legal team presented for Anne A. Wedah & Co Advocates in Nairobi." };
+const lawyers = [
+  {image:"/team/amara-mwangi.webp",name:"Amara Mwangi",role:"Managing Partner",focus:"Commercial & Business Law",bio:"A demo partner profile focused on business structuring, commercial agreements, governance and strategic legal advice for enterprises."},
+  {image:"/team/steve-otieno.webp",name:"Steve Otieno",role:"Senior Partner",focus:"Litigation & Dispute Resolution",bio:"A demo disputes profile representing clients in civil, criminal and commercial matters, as well as negotiation, mediation and arbitration."},
+  {image:"/team/frida-wanjala.webp",name:"Frida Wanjala",role:"Partner",focus:"Succession, Family & Property",bio:"A demo private-client profile advising on succession, family law, conveyancing, title review and property-related disputes."}
+];
+export default function TeamPage(){return <main id="top"><div className="noise" aria-hidden="true"/><SiteHeader/><section className="page-hero"><div className="section-number">OUR PEOPLE</div><h1>Experienced minds.<br/><i>Client-focused counsel.</i></h1><p>Our demo team showcases the breadth of expertise Anne A. Wedah &amp; Co Advocates can present to prospective clients across its core practice areas.</p></section><section className="team-page section-pad"><div className="team-page-grid">{lawyers.map((lawyer,index)=><article className="team-profile" key={lawyer.name}><div className="portrait"><Image src={lawyer.image} alt={`${lawyer.name}, ${lawyer.role} — demo profile`} fill sizes="(max-width: 900px) 100vw, 420px"/><small>0{index+1}</small></div><div className="team-profile-copy"><div><h2>{lawyer.name}</h2><span>{lawyer.role}</span></div><p>{lawyer.bio}</p><small>{lawyer.focus}</small></div></article>)}</div></section><section className="statement section-pad"><div className="section-number">HOW WE WORK</div><div className="statement-copy"><h2>Practical guidance.<br/><i>Clear accountability.</i></h2><div><p>From family and property matters to business advice and complex litigation, the firm presents a responsive, discreet and solutions-oriented approach.</p><a className="line-link" href="/contact">Work with our team <span>→</span></a></div></div></section><SiteFooter/></main>}

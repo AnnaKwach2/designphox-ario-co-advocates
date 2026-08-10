@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+import { SiteHeader } from "../components/SiteHeader";
+import { SiteFooter } from "../components/SiteFooter";
+import { ContactForm } from "./ContactForm";
+export const metadata:Metadata={title:"Contact Anne A. Wedah & Co Advocates | Nairobi",description:"Contact Anne A. Wedah & Co Advocates at Bishops Garden Towers, 1st Ngong Avenue, Nairobi."};
+export default function ContactPage(){return <main id="top"><div className="noise" aria-hidden="true"/><SiteHeader/><section className="page-hero compact"><div className="section-number">CONTACT</div><h1>Let&apos;s discuss<br/><i>what matters.</i></h1><p>Every enquiry is handled with discretion. The office is open Monday to Friday, 8:00 AM to 5:00 PM.</p></section><section className="contact-page section-pad"><div className="contact-panel"><div className="section-number">REACH OUR TEAM</div><h2>Confidential.<br/><i>Responsive.</i></h2><div className="contact-page-details"><div><span>OFFICE</span><p>2nd Floor, Bishops Garden Towers<br/>1st Ngong Avenue, Nairobi, Kenya<br/>P.O. Box 53013–00200, City Square</p></div><div><span>TELEPHONE</span><a href="tel:+254202736999">+254 20 2736999</a><br/><a href="tel:+254728652692">+254 728 652692</a><br/><a href="tel:+254722734375">+254 722 734375</a></div></div></div><ContactForm/></section><SiteFooter/></main>}

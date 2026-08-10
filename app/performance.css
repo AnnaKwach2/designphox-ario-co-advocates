@@ -1,0 +1,223 @@
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-source-sans), "Segoe UI", Arial, sans-serif;
+}
+
+button,
+input,
+textarea,
+select,
+.footer-brand p,
+.footer-disclaimer,
+.expertise-dropdown small,
+.expertise-dropdown .all-expertise,
+.virtual-assistant {
+  font-family: var(--font-source-sans), "Segoe UI", Arial, sans-serif !important;
+}
+
+h1,
+h2,
+.practice-card h3,
+.lawyer h3,
+.footer-brand p,
+.expertise-overview h2,
+.service-section h2,
+.matter-section h2,
+.expertise-cta h2,
+.matter-list p,
+.next-practice strong,
+.team-profile-copy h2 {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.brand-mark::after,
+.brand-mark i,
+.brand-mark b,
+.metrics strong,
+footer > p,
+.service-list h3,
+.expertise-dropdown > a,
+.assistant-toggle-mark,
+.assistant-head strong,
+.amanya-monogram,
+.amanya-wordmark strong {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+/* Readability scale: preserve the editorial hierarchy while keeping supporting copy comfortable. */
+.section-number,
+.eyebrow {
+  font-size: 11px;
+}
+
+.hero-copy > p,
+.page-hero p,
+.expertise-title p,
+.section-heading > p,
+.statement-copy p,
+.team-intro > p,
+.contact-copy > p,
+.overview-copy p,
+.expertise-cta p,
+.team-profile-copy p {
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.practice-card p {
+  color: #b4b6b1;
+  font-size: 16px;
+  line-height: 1.75;
+  max-width: 94%;
+}
+
+.card-link,
+.text-link,
+.line-link {
+  font-size: 12px;
+}
+
+.lawyer p {
+  font-size: 13px;
+}
+
+.lawyer-copy > span {
+  color: #a5a8a3;
+  font-size: 12px;
+}
+
+.contact-details a,
+.contact-details p,
+.contact-page-details p,
+.contact-page-details a {
+  color: #c2c4be;
+  font-size: 15px;
+}
+
+.contact-form label {
+  font-size: 13px;
+}
+
+.checkbox,
+.success {
+  font-size: 13px;
+}
+
+.footer-brand p {
+  color: #b4b7b2 !important;
+  font-size: 15px !important;
+}
+
+.footer-column h3 {
+  font-size: 11px;
+}
+
+.footer-column a {
+  color: #b6b9b4 !important;
+  font-size: 14px !important;
+  line-height: 1.5;
+}
+
+.footer-disclaimer {
+  color: #b8bbb5 !important;
+  font-size: 14px !important;
+}
+
+.footer-bottom {
+  color: #929690 !important;
+  font-size: 11px !important;
+  line-height: 1.6;
+}
+
+.assistant-body,
+.assistant-disclaimer {
+  font-size: 14px;
+}
+
+@media (min-width: 901px) {
+  .hero {
+    padding-left: clamp(48px, 5vw, 96px);
+    padding-right: clamp(48px, 5vw, 96px);
+  }
+
+  .hero-copy {
+    width: min(54vw, 1000px);
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(58px, 6vw, 108px);
+    line-height: 1.02;
+  }
+
+  .hero-headline-line {
+    display: block;
+    white-space: nowrap;
+  }
+
+  .hero-copy > p {
+    margin-top: 44px;
+    margin-bottom: 38px;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Keep essential practice-area lists visible when mobile browsers defer or
+     skip IntersectionObserver callbacks during fast scrolling. */
+  .motion-ready .service-list > div.reveal-target,
+  .motion-ready .matter-list > div.reveal-target {
+    opacity: 1;
+    transform: none;
+    clip-path: none;
+  }
+
+  .hero-copy h1,
+  .page-hero h1,
+  .expertise-title h1 {
+    font-size: clamp(42px, 12vw, 48px);
+    line-height: 0.98;
+  }
+
+  .statement h2,
+  .section-heading h2,
+  .team h2,
+  .contact h2,
+  .expertise-overview h2,
+  .service-section h2,
+  .matter-section h2,
+  .expertise-cta h2,
+  .contact-panel h2 {
+    font-size: clamp(36px, 10.5vw, 42px);
+    line-height: 1.05;
+  }
+
+  .team-profile-copy h2 {
+    font-size: clamp(30px, 8.5vw, 36px);
+    line-height: 1.05;
+  }
+
+  .practice-card h3 {
+    font-size: 24px;
+    line-height: 1.15;
+  }
+
+  .hero-copy > p,
+  .page-hero p,
+  .expertise-title p,
+  .section-heading > p,
+  .statement-copy p,
+  .team-intro > p,
+  .contact-copy > p,
+  .overview-copy p,
+  .expertise-cta p,
+  .team-profile-copy p {
+    font-size: 16px;
+  }
+
+  .practice-card p {
+    font-size: 15px;
+  }
+}
