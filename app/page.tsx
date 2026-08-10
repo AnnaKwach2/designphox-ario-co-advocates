@@ -5,9 +5,9 @@ import { SiteFooter } from "./components/SiteFooter";
 import { HomeContactForm } from "./components/HomeContactForm";
 
 const lawyers = [
-  { image: "/team/amara-mwangi.webp", name: "Amara Mwangi", role: "Managing Partner · Demo Profile", focus: "Tax & Commercial Law" },
-  { image: "/team/steve-otieno.webp", name: "Steve Otieno", role: "Senior Partner · Demo Profile", focus: "Procurement & Civil Representation" },
-  { image: "/team/frida-wanjala.webp", name: "Frida Wanjala", role: "Partner · Demo Profile", focus: "Family Law" },
+  { image: "/team/amara-mwangi.webp", name: "Amara Mwangi", role: "Managing Partner", focus: "Tax & Commercial Law" },
+  { image: "/team/steve-otieno.webp", name: "Steve Otieno", role: "Senior Partner", focus: "Procurement & Civil Representation" },
+  { image: "/team/frida-wanjala.webp", name: "Frida Wanjala", role: "Partner", focus: "Family Law" },
 ];
 
 export default function Home() {
@@ -39,8 +39,8 @@ export default function Home() {
       </section>
 
       <section className="team section-pad" id="team">
-        <div className="team-intro"><div className="section-number">03 — OUR PEOPLE</div><h2>Capable minds.<br /><i>Practical focus.</i></h2><p>Demo lawyer profiles illustrating how the firm&apos;s expertise can be presented to prospective clients.</p><a className="line-link" href="/our-team">Meet the firm <span>→</span></a></div>
-        <div className="lawyer-list">{lawyers.map((lawyer, index) => <article className="lawyer" key={lawyer.name}><div className="portrait"><Image src={lawyer.image} alt={`${lawyer.name}, ${lawyer.role} — demo profile`} fill sizes="(max-width: 600px) 100vw, (max-width: 900px) 33vw, 22vw" /><small>0{index + 1}</small></div><div className="lawyer-copy"><h3>{lawyer.name}</h3><p>{lawyer.role}</p><span>{lawyer.focus}</span></div></article>)}</div>
+        <div className="team-intro"><div className="section-number">03 — OUR PEOPLE</div><h2>Capable minds.<br /><i>Practical focus.</i></h2><p>Our lawyers combine focused legal knowledge with practical judgment and a clear commitment to each client&apos;s objectives.</p><a className="line-link" href="/our-team">Meet the firm <span>→</span></a></div>
+        <div className="lawyer-list">{lawyers.map((lawyer, index) => <article className="lawyer" key={lawyer.name}><div className="portrait"><Image src={lawyer.image} alt={`${lawyer.name}, ${lawyer.role}`} fill sizes="(max-width: 600px) 100vw, (max-width: 900px) 33vw, 22vw" /><small>0{index + 1}</small></div><div className="lawyer-copy"><h3>{lawyer.name}</h3><p>{lawyer.role}</p><span>{lawyer.focus}</span></div></article>)}</div>
       </section>
 
       <section className="contact section-pad" id="contact">
