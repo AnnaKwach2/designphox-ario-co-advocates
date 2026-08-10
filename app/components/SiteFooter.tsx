@@ -8,7 +8,7 @@ export function SiteFooter() {
       <div className="footer-grid">
         <div className="footer-brand">
           <a className="brand ario-brand footer-ario-brand" href="/#home" aria-label="Ario & Co Advocates home"><Image src="/ario-logo.png" alt="Ario & Co Advocates" width={87} height={58} /><span className="ario-wordmark"><strong>Ario &amp; Co</strong><small>Advocates</small></span></a>
-          <p>Practical legal counsel for businesses,<br />families and private clients in Kenya.</p>
+          <p>A full-service Nairobi law firm.<br />Practical counsel for individuals and businesses.</p>
           <div className="socials" aria-label="Social media links">
             <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook demo link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-9h3l.5-3.5h-3.5V7.25c0-1.02.28-1.71 1.75-1.71H17V2.4c-.3-.04-1.35-.13-2.57-.13-2.55 0-4.3 1.56-4.3 4.42V9.5H7.25V13h2.88v9h3.37Z" /></svg></a>
             <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram demo link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.7 2h8.6A5.71 5.71 0 0 1 22 7.7v8.6a5.71 5.71 0 0 1-5.7 5.7H7.7A5.71 5.71 0 0 1 2 16.3V7.7A5.71 5.71 0 0 1 7.7 2Zm-.2 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm9.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" /></svg></a>
